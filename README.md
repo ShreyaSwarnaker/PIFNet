@@ -63,6 +63,11 @@ Protein sequences, GO annotations and the train/validation/test splits are taken
 | Gene Ontology (`go-basic.obo`) | https://geneontology.org |
 | ProtVec 3-gram vectors | https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/JMFHTN |
 
+
+## PIFNet architecture
+![PIFNet architecture](PIFNet_architecture.png)
+
+
 ## Installation
 
 ```bash
